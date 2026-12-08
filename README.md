@@ -1,17 +1,8 @@
 # ZJY-HSBL Portfolio
 
-Research & Engineering Portfolio for **ZJY-HSBL / 海生不浪**.
+海生不浪的个人网站：[zjy-hsbl.github.io](https://zjy-hsbl.github.io/)。
 
-> Software Engineering × Visual Intelligence × Intelligent Systems  
-> 软件工程 × 视觉智能 × 智能系统
-
-Live site: https://zjy-hsbl.github.io/
-
-## Overview / 项目简介
-
-This repository contains a dependency-free personal technical portfolio built with plain HTML, CSS and JavaScript. It presents research directions, selected projects, publications, awards, a research timeline and project case studies.
-
-本仓库是海生不浪的个人技术主页，使用原生 HTML、CSS 与 JavaScript 构建，不依赖前端框架或构建工具。网站集中展示研究方向、代表性项目、学术成果、竞赛经历、研究时间线以及旗舰项目 Case Study。
+使用原生 HTML、CSS 和 JavaScript 编写，展示研究方向、论文、项目和竞赛经历，无需前端框架或构建工具。
 
 ## Site Structure / 网站结构
 
