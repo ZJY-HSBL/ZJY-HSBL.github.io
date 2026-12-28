@@ -15,7 +15,7 @@
 │   ├── scoliovision/
 │   ├── nexatrack/
 │   ├── sage-seg/
-│   └── dynaflux/               # Flagship case studies / 旗舰项目
+│   └── dynaflux/               # Project pages / 项目页面
 ├── app.js                      # Homepage behavior
 ├── navigation.js               # Global command palette
 ├── projects.js                 # Project catalog
@@ -28,7 +28,7 @@
 └── site.webmanifest
 ```
 
-## Features / 主要特性
+## Site features / 网站功能
 
 - Research Graph connecting software engineering, visual intelligence, medical intelligence, spatiotemporal learning and intelligent systems.
 - Dynamic GitHub project metadata with a 30-minute local cache and static fallback.
@@ -41,9 +41,7 @@
 
 ## Local Preview / 本地预览
 
-No build step is required.
-
-无需安装依赖或执行构建，直接启动一个本地静态服务器即可：
+No build step is required. 直接启动静态服务器即可：
 
 ```bash
 python -m http.server 8000
